@@ -4,6 +4,13 @@
     <i>TurboWarp, Scratch, and WebGL compiler to native Android apps.</i>
 </div>
 
+# Development Hiatus
+Our original idea behind Warpdroid was to make Scratch 3 games run seamlessly on Android devices, however, we didn't really actually develop the project because a more efficient solution emerged.
+
+Check out [Scratch Everywhere!](https://github.com/ScratchEverywhere/ScratchEverywhere), which is an ultra-fast C++ runtime for Scratch that runs anywhere. It will be getting Android and extensions support soon, including custom game bundling like Warpdroid was supposed to have, check it out!
+
+I might probably get back to develop this in the future, but for now my focus changed to the development of that runtime.
+
 ## About
 **Warpdroid** is a GUI for automating the process of embedding WebGL-powered apps and games into a native Android app project
 
